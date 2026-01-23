@@ -1,0 +1,11 @@
+[project]
+name = "zverp-addons-timesheet"
+version = "16.0"
+dependencies = [
+    "odoo-addon-hr_timesheet_sheet==16.0.*",
+]
+classifiers=[
+    "Programming Language :: Python",
+    "Framework :: Odoo",
+    "Framework :: Odoo :: 16.0",
+]
